@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>c:/Users/Shandeé Incapuiño/Desktop/KzaChorros/KzaChorros/Content/Music/MusicaFondo.mp3</SourceFile>
+  <SourceTime>2025-06-27T00:06:00.2103283-03:00</SourceTime>
+  <DestFile>c:/Users/Shandeé Incapuiño/Desktop/KzaChorros/KzaChorros/Content/bin/DesktopGL/Music/MusicaFondo.xnb</DestFile>
+  <DestTime>2025-11-27T04:25:57.9236956-03:00</DestTime>
+  <Importer>Mp3Importer</Importer>
+  <ImporterTime>2025-06-02T07:31:02-03:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2025-06-02T07:31:02-03:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>c:/Users/Shandeé Incapuiño/Desktop/KzaChorros/KzaChorros/Content/bin/DesktopGL/Music/MusicaFondo.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>

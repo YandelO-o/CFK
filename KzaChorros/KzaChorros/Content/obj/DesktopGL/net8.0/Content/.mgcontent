@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/Autos/GreenCar.png</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/carro/Auto2.png</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/carro/Falcon.png</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/DefaultFont.spritefont</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/EfectosSonido/explosionSound.wav</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/EfectosSonido/motor.mp3</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/Fondo/Mapa.png</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/Logo/CarForceKilometers.png</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/Music/MusicaFondo.mp3</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/Music/MusicaFondo2.mp3</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/sprites/Coca.png</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/sprites/Corazon.png</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/sprites/explosion.png</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/sprites/publicidad.png</File>
+    <File>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/sprites/publicidad2.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

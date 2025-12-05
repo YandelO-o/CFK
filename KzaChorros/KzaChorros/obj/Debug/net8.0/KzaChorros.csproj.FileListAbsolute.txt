@@ -1,0 +1,102 @@
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Autos\GreenCar.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Fondo\Mapa.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.exe
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.deps.json
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.runtimeconfig.json
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.dll
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.pdb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\MonoGame.Framework.dll
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\NVorbis.dll
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\android-arm\native\libopenal.so
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\android-x64\native\libopenal.so
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\android-x86\native\libopenal.so
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\osx\native\libopenal.dylib
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\win-x64\native\openal.dll
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\mgcb.tool.restore
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.csproj.AssemblyReference.cache
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.csproj.Up2Date
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.dll
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\refint\KzaChorros.dll
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.pdb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\ref\KzaChorros.dll
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\carro\carro.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Autos\GreenCar.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Fondo\Mapa.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.exe
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.deps.json
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.runtimeconfig.json
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.dll
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\KzaChorros.pdb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\MonoGame.Framework.dll
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\NVorbis.dll
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\android-arm\native\libopenal.so
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\android-x64\native\libopenal.so
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\android-x86\native\libopenal.so
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\osx\native\libopenal.dylib
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\win-x64\native\openal.dll
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\mgcb.tool.restore
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.csproj.AssemblyReference.cache
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.AssemblyInfoInputs.cache
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.AssemblyInfo.cs
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.csproj.CoreCompileInputs.cache
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.csproj.Up2Date
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.dll
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\refint\KzaChorros.dll
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.pdb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\KzaChorros.genruntimeconfig.cache
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\obj\Debug\net8.0\ref\KzaChorros.dll
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Music\MusicaFondo.ogg
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Music\MusicaFondo.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\DefaultFont.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Music\MusicaFondo2.ogg
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Music\MusicaFondo2.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Logo\CarForceKilometers.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\publicidad.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\publicidad2.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\carro\Falcon.xnb
+C:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\carro\Auto2.xnb
+c:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\Coca.xnb
+c:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\Corazon.xnb
+c:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\EfectosSonido\motor.xnb
+c:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\explosion.xnb
+c:\Users\Shandeé Incapuiño\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\EfectosSonido\explosionSound.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\carro\carro.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Music\MusicaFondo2.ogg
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\carro\Auto2.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\carro\Falcon.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\DefaultFont.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\EfectosSonido\explosionSound.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\EfectosSonido\motor.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Logo\CarForceKilometers.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Music\MusicaFondo.ogg
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Music\MusicaFondo.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\Music\MusicaFondo2.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\Coca.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\Corazon.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\explosion.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\publicidad.xnb
+C:\Users\Alumno\Desktop\KzaChorros\KzaChorros\bin\Debug\net8.0\Content\sprites\publicidad2.xnb

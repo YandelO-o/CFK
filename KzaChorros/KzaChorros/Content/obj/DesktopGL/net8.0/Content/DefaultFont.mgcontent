@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/DefaultFont.spritefont</SourceFile>
+  <SourceTime>2025-11-13T21:55:39.7595798-03:00</SourceTime>
+  <DestFile>C:/Users/Alumno/Desktop/KzaChorros/KzaChorros/Content/bin/DesktopGL/Content/DefaultFont.xnb</DestFile>
+  <DestTime>2025-12-05T09:00:48.5766101-03:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2025-06-02T07:31:02-03:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2025-06-02T07:31:02-03:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>
